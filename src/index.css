@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* Your custom styles (if any) go below here */
+/* Your custom styles (if any) go below here */
+body {
+  background-color: #f3f4f6; /* matches gray-100 */
+  /* padding: 20px; */
+  
+}
+
+button {
+  cursor: pointer;
+}
